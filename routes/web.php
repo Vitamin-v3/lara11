@@ -7,5 +7,5 @@ use Illuminate\Support\Facades\Route;
 //});
 
 Route::get('/', function () {
-    return 'Hello world!';
+    return 'Hello world222!';
 });
